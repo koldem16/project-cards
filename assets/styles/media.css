@@ -1,0 +1,17 @@
+@media (max-width: 900px) {
+    .casual__container{
+        flex-wrap: wrap;
+        justify-content: start;
+    }
+    .casual__card-jeans {
+        margin-left: 10px;
+        margin-bottom: 10px;
+    }
+    .casual__card-shirt{
+        margin-left: 10px;
+    }
+    .casual__card-sleeve{
+        margin-top: 10px;
+        margin-left: 10px;
+    }
+}

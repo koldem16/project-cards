@@ -1,0 +1,84 @@
+@import'./reset.css';
+
+.casual__container{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+}
+
+.casual__card-jeans{
+    background-color: white;
+    height: 445px;
+    width: 296px;
+}
+
+.casual__card-shirt{
+    background-color: white;
+    height: 445px;
+    width: 296px;
+}
+
+.casual__card-jeans{
+    width: 296px;
+}
+
+.casual__jeans{
+    margin-top: 70px;
+    border-radius: 20px;
+}
+
+.casual__shirt{
+    margin-top: 70px;
+    border-radius: 20px;
+}
+
+.casual__card-sleeve{
+    background-color: white;
+    height: 445px;
+    width: 296px;
+}
+
+.casual__sleeve{
+    margin-top: 70px;
+    border-radius: 20px;
+}
+
+.casual__h3{
+    margin-top: 5px;
+    font-weight: 600;
+}
+
+.casual__stars-rating{
+    display: flex;
+    margin-top: 5px;
+}
+
+.casual__rating{
+    padding-left: 8px;
+}
+
+.casual__price{
+    margin-top: 5px;
+}
+
+.casual__price-discount{
+    display: flex;
+}
+
+.casual__old-price{
+    margin-top: 5px;
+    margin-left: 10px;
+}
+
+.casual__discount{
+    margin-top: 3px;
+    margin-left: 10px;
+    text-align: center;
+    color: #ff3333;
+    height: 18px;
+    width: 53px;
+    border-radius: 62px;
+    background-color: #e39a9a;
+}
